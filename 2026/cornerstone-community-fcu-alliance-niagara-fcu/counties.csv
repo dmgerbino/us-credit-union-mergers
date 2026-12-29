@@ -1,0 +1,3 @@
+fips,county,state,market_deposits,buyer_deposits,target_deposits,buyer_share,target_share,combined_share,combined_rank,hhi_before,hhi_after,hhi_change,competitors,credit_union_share,credit_union_figures_allocated
+36063,Niagara,NY,4863002139,571731871,21569324,11.757,0.444,12.2,4,1618,1629,10,18,23.868,yes
+36029,Erie,NY,66715850485,95288645,0,0.143,0.0,0.143,27,4098,4098,0,66,5.174,yes

@@ -1,0 +1,6 @@
+fips,county,state,market_deposits,buyer_deposits,target_deposits,buyer_share,target_share,combined_share,combined_rank,hhi_before,hhi_after,hhi_change,competitors,credit_union_share,credit_union_figures_allocated
+8059,Jefferson,CO,22236007739,393290406,0,1.769,0.0,1.769,15,1041,1041,0,43,25.481,yes
+30031,Gallatin,MT,5771828493,0,90476647,0.0,1.568,1.568,12,1511,1511,0,21,9.202,yes
+30067,Park,MT,617713882,0,30158882,0.0,4.882,4.882,6,2292,2292,0,5,4.882,yes
+30097,Sweet Grass,MT,195629882,0,30158882,0.0,15.416,15.416,4,2845,2845,0,3,15.416,yes
+30057,Madison,MT,370360236,0,30158882,0.0,8.143,8.143,5,2793,2793,0,4,17.868,yes

@@ -1,0 +1,5 @@
+fips,county,state,market_deposits,buyer_deposits,target_deposits,buyer_share,target_share,combined_share,combined_rank,hhi_before,hhi_after,hhi_change,competitors,credit_union_share,credit_union_figures_allocated
+17019,Champaign,IL,8267364895,403649770,0,4.882,0.0,4.882,4,1820,1820,0,35,8.64,yes
+17113,McLean,IL,11131356153,201824885,0,1.813,0.0,1.813,9,2365,2365,0,34,59.032,yes
+17183,Vermilion,IL,1850044569,100912442,0,5.455,0.0,5.455,7,1138,1138,0,18,18.788,yes
+17031,Cook,IL,475466442543,0,126478000,0.0,0.027,0.027,82,1113,1113,0,152,1.969,yes

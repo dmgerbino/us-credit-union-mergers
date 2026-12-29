@@ -1,0 +1,1771 @@
+{
+ "slug": "sound-cu-solarity-cu",
+ "deal": {
+  "slug": "sound-cu-solarity-cu",
+  "site": "cu",
+  "track": "cu",
+  "announced": "2026-12-09",
+  "buyer": {
+   "name": "Sound Credit Union",
+   "short": "Sound",
+   "cu_number": 66331,
+   "city": "Tacoma",
+   "state": "WA"
+  },
+  "target": {
+   "name": "Solarity Credit Union",
+   "short": "Solarity",
+   "cu_number": 68061,
+   "city": "Yakima",
+   "state": "WA"
+  },
+  "price_text": "Not applicable: credit union mergers have no price.",
+  "consideration": "member vote",
+  "structure": "Solarity merges into Sound and keeps its name as a division for at least two years.",
+  "expected_close": "Mid-2027, with systems joined in 2028",
+  "approvals": "NCUA, Washington regulators and Solarity members.",
+  "retention": "Sound says it plans no job losses or branch closures and will offer every Solarity employee a position. Solarity's CEO retires when the merger closes.",
+  "reason": "To build a stronger credit union with more convenience and services while keeping community ties.",
+  "sources": [
+   [
+    "Sound Credit Union announcement",
+    "https://www.soundcu.com/blog/sound-and-solarity-announce-intent-to-merge/"
+   ],
+   [
+    "CU Daily",
+    "https://thecudaily.com/two-washington-state-cus-announce-plans-to-combine-into-4-2-billion-credit-union/"
+   ]
+  ],
+  "stated": {
+   "buyer_assets_b": 3.4,
+   "target_assets_m": 811
+  }
+ },
+ "meta": {
+  "buyer": {
+   "trend": [
+    {
+     "q": "Q4 2024",
+     "roa": null,
+     "cof": null,
+     "nim": null
+    },
+    {
+     "q": "Q1 2025",
+     "roa": 0.4332193463369327,
+     "cof": 2.0602285198550088,
+     "nim": 3.1608633252331404
+    },
+    {
+     "q": "Q2 2025",
+     "roa": 0.6017355382806017,
+     "cof": 1.989550855871738,
+     "nim": 3.3697654543121596
+    },
+    {
+     "q": "Q3 2025",
+     "roa": 0.5100295742626233,
+     "cof": 2.0606287726421186,
+     "nim": 3.3298133016034512
+    },
+    {
+     "q": "Q4 2025",
+     "roa": 0.5635180284204792,
+     "cof": 2.050482630653446,
+     "nim": 3.398998782775727
+    },
+    {
+     "q": "Q1 2026",
+     "roa": 0.841564255134165,
+     "cof": 2.0347708742845434,
+     "nim": 3.2101228102220456
+    },
+    {
+     "q": "Q2 2026",
+     "roa": 1.0412314637122007,
+     "cof": 1.9629448685478432,
+     "nim": 3.5902210782617585
+    },
+    {
+     "q": "Q3 2026",
+     "roa": 0.7597850806861791,
+     "cof": 2.030853563290005,
+     "nim": 3.6723911852762123
+    }
+   ],
+   "name": "SOUND",
+   "cu_number": 66331,
+   "cu_type": "state",
+   "low_income": true,
+   "ncua_url": "https://mapping.ncua.gov/ResearchCreditUnion.aspx?charter=66331",
+   "rssd": "248473"
+  },
+  "target": {
+   "trend": [
+    {
+     "q": "Q4 2024",
+     "roa": null,
+     "cof": null,
+     "nim": null
+    },
+    {
+     "q": "Q1 2025",
+     "roa": 0.31868757785864915,
+     "cof": 1.576539925106401,
+     "nim": 3.2138247473885038
+    },
+    {
+     "q": "Q2 2025",
+     "roa": 0.705114642562509,
+     "cof": 1.6220392534436987,
+     "nim": 3.203271651317034
+    },
+    {
+     "q": "Q3 2025",
+     "roa": 0.8729493677849075,
+     "cof": 1.7795904961921822,
+     "nim": 3.292392934486975
+    },
+    {
+     "q": "Q4 2025",
+     "roa": 0.3803579580944327,
+     "cof": 1.8864178328594428,
+     "nim": 3.1004410147275925
+    },
+    {
+     "q": "Q1 2026",
+     "roa": 0.18187134694315377,
+     "cof": 1.6769110383648356,
+     "nim": 3.151894210505545
+    },
+    {
+     "q": "Q2 2026",
+     "roa": -0.17658110033702185,
+     "cof": 1.5669414636529064,
+     "nim": 3.3984053813636885
+    },
+    {
+     "q": "Q3 2026",
+     "roa": 1.080503661205793,
+     "cof": 1.4523481972068844,
+     "nim": 3.4618195776679723
+    }
+   ],
+   "name": "SOLARITY",
+   "cu_number": 68061,
+   "cu_type": "state",
+   "low_income": true,
+   "ncua_url": "https://mapping.ncua.gov/ResearchCreditUnion.aspx?charter=68061",
+   "rssd": "340993"
+  }
+ },
+ "facts": {
+  "b_assets": {
+   "value": 3414696829.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance"
+  },
+  "b_loans": {
+   "value": 2798039638.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance"
+  },
+  "b_deposits": {
+   "value": 2956184735.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance",
+   "note": "total shares and deposits"
+  },
+  "b_net_worth": {
+   "value": 381082073.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance"
+  },
+  "b_nw_ratio": {
+   "value": 11.16,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "ratio"
+  },
+  "b_members": {
+   "value": 186929.0,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance"
+  },
+  "b_employees": {
+   "value": 468.0,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance",
+   "note": "full-time plus part-time employees"
+  },
+  "b_delinq_ratio": {
+   "value": 1.036680989291975,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "ratio",
+   "note": "loans two or more months delinquent, over total loans"
+  },
+  "b_acl": {
+   "value": 25298860.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance"
+  },
+  "b_mbl": {
+   "value": 832863131.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance",
+   "note": "net member business loan balance"
+  },
+  "b_business_loans": {
+   "value": 0.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance",
+   "note": "total business loans outstanding"
+  },
+  "b_first_mortgage": {
+   "value": 0.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance"
+  },
+  "b_ni_q": {
+   "value": 6475131.0,
+   "unit": "usd",
+   "as_of": "Q3 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "quarter",
+   "note": "year-to-date Sept. 30 minus year-to-date June 30"
+  },
+  "b_ni_ytd": {
+   "value": 22533779.0,
+   "unit": "usd",
+   "as_of": "Jan. 1 to Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "year to date"
+  },
+  "b_roa": {
+   "value": 0.7597850806861791,
+   "unit": "pct",
+   "as_of": "Q3 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "quarter, annualized",
+   "note": "quarterly net income x 4 over average assets"
+  },
+  "b_cof": {
+   "value": 2.030853563290005,
+   "unit": "pct",
+   "as_of": "Q3 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "quarter, annualized",
+   "note": "quarterly interest and dividend expense x 4 over average shares and deposits"
+  },
+  "b_nim": {
+   "value": 3.6723911852762123,
+   "unit": "pct",
+   "as_of": "Q3 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "quarter, annualized",
+   "note": "quarterly net interest income x 4 over average assets"
+  },
+  "b_fee_per_member": {
+   "value": 93.85989332848301,
+   "unit": "usd",
+   "as_of": "Q3 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "quarter, annualized",
+   "note": "quarterly fee income x 4 per member"
+  },
+  "b_branches": {
+   "value": 25,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance",
+   "note": "NCUA branch list, offices with member services"
+  },
+  "b_member_growth": {
+   "value": 11.650728991835058,
+   "unit": "pct",
+   "as_of": "Dec. 31, 2024 to Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "change"
+  },
+  "b_asset_growth": {
+   "value": 7.964845485545968,
+   "unit": "pct",
+   "as_of": "Dec. 31, 2024 to Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "change"
+  },
+  "b_nw_ratio_2024": {
+   "value": 10.84,
+   "unit": "pct",
+   "as_of": "Dec. 31, 2024",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "ratio"
+  },
+  "t_assets": {
+   "value": 811970798.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance"
+  },
+  "t_loans": {
+   "value": 665141802.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance"
+  },
+  "t_deposits": {
+   "value": 624783743.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance",
+   "note": "total shares and deposits"
+  },
+  "t_net_worth": {
+   "value": 143631957.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance"
+  },
+  "t_nw_ratio": {
+   "value": 17.69,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "ratio"
+  },
+  "t_members": {
+   "value": 44842.0,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance"
+  },
+  "t_employees": {
+   "value": 118.0,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance",
+   "note": "full-time plus part-time employees"
+  },
+  "t_delinq_ratio": {
+   "value": 0.3534613210191832,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "ratio",
+   "note": "loans two or more months delinquent, over total loans"
+  },
+  "t_acl": {
+   "value": 2325004.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance"
+  },
+  "t_mbl": {
+   "value": 266137280.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance",
+   "note": "net member business loan balance"
+  },
+  "t_business_loans": {
+   "value": 0.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance",
+   "note": "total business loans outstanding"
+  },
+  "t_first_mortgage": {
+   "value": 0.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance"
+  },
+  "t_ni_q": {
+   "value": 2181929.0,
+   "unit": "usd",
+   "as_of": "Q3 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "quarter",
+   "note": "year-to-date Sept. 30 minus year-to-date June 30"
+  },
+  "t_ni_ytd": {
+   "value": 2199800.0,
+   "unit": "usd",
+   "as_of": "Jan. 1 to Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "year to date"
+  },
+  "t_roa": {
+   "value": 1.080503661205793,
+   "unit": "pct",
+   "as_of": "Q3 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "quarter, annualized",
+   "note": "quarterly net income x 4 over average assets"
+  },
+  "t_cof": {
+   "value": 1.4523481972068844,
+   "unit": "pct",
+   "as_of": "Q3 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "quarter, annualized",
+   "note": "quarterly interest and dividend expense x 4 over average shares and deposits"
+  },
+  "t_nim": {
+   "value": 3.4618195776679723,
+   "unit": "pct",
+   "as_of": "Q3 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "quarter, annualized",
+   "note": "quarterly net interest income x 4 over average assets"
+  },
+  "t_fee_per_member": {
+   "value": 79.2574818250747,
+   "unit": "usd",
+   "as_of": "Q3 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "quarter, annualized",
+   "note": "quarterly fee income x 4 per member"
+  },
+  "t_branches": {
+   "value": 6,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance",
+   "note": "NCUA branch list, offices with member services"
+  },
+  "t_member_growth": {
+   "value": -7.650802150050451,
+   "unit": "pct",
+   "as_of": "Dec. 31, 2024 to Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "change"
+  },
+  "t_asset_growth": {
+   "value": -0.22071749871219737,
+   "unit": "pct",
+   "as_of": "Dec. 31, 2024 to Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "change"
+  },
+  "t_nw_ratio_2024": {
+   "value": 16.87,
+   "unit": "pct",
+   "as_of": "Dec. 31, 2024",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "ratio"
+  },
+  "comb_assets": {
+   "value": 4226667627.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "buyer + target, before purchase accounting"
+  },
+  "share_assets": {
+   "value": 19.210661203003554,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "target share of combined assets"
+  },
+  "comb_loans": {
+   "value": 3463181440.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "buyer + target, before purchase accounting"
+  },
+  "share_loans": {
+   "value": 19.206091668128135,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "target share of combined loans"
+  },
+  "comb_deposits": {
+   "value": 3580968478.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "buyer + target, before purchase accounting"
+  },
+  "share_deposits": {
+   "value": 17.44733992601205,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "target share of combined deposits"
+  },
+  "comb_employees": {
+   "value": 586.0,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "buyer + target, before purchase accounting"
+  },
+  "share_employees": {
+   "value": 20.13651877133106,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "target share of combined employees"
+  },
+  "comb_branches": {
+   "value": 31,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "buyer + target, before purchase accounting"
+  },
+  "share_branches": {
+   "value": 19.35483870967742,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "target share of combined branches"
+  },
+  "comb_ni_q": {
+   "value": 8657060.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "buyer + target, before purchase accounting"
+  },
+  "share_ni_q": {
+   "value": 25.204041556833385,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "target share of combined ni_q"
+  },
+  "share_net_worth": {
+   "value": 27.373378409569117,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "target share of combined net worth"
+  },
+  "comb_nw_ratio": {
+   "value": 12.414366974306683,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "(net worth buyer + target) / (assets buyer + target)",
+   "estimate": true
+  },
+  "nw_dilution": {
+   "value": 1.2543669743066825,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "combined net worth ratio minus continuing credit union ratio",
+   "estimate": true
+  },
+  "mbl_cap": {
+   "value": 918249552.5,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "1.75 x combined net worth",
+   "estimate": true
+  },
+  "comb_mbl": {
+   "value": 1099000411.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "buyer + target member business loans"
+  },
+  "mbl_use": {
+   "value": 119.68428495368093,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "combined member business loans over the 1.75x cap",
+   "estimate": true
+  },
+  "cof_gap": {
+   "value": 0.5785053660831205,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "continuing minus merging credit union cost of funds, Q3 2026"
+  },
+  "b_low_income": {
+   "value": 1,
+   "unit": "flag",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "flag"
+  },
+  "t_low_income": {
+   "value": 1,
+   "unit": "flag",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "flag"
+  },
+  "mbl_exempt": {
+   "value": 1,
+   "unit": "flag",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "continuing credit union is low-income designated, which exempts it from the member business loan cap"
+  },
+  "b_mbl_use": {
+   "value": 124.88695293280226,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "credit union member business loans today over 1.75 x its net worth"
+  },
+  "n_counties": {
+   "value": 7,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "counties where either party has a branch"
+  },
+  "n_overlap": {
+   "value": 0,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "counties where both parties have a branch"
+  },
+  "n_lead_after": {
+   "value": 0,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "counties where the combined entity ranks first"
+  },
+  "n_top3_after": {
+   "value": 0,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "counties where the combined entity ranks in the top three"
+  },
+  "n_hhi_screen": {
+   "value": 0,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "counties with post-deal HHI above 1,800 and a change above 200"
+  },
+  "n_cu_heavy": {
+   "value": 5,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "counties where credit unions hold an estimated 25% or more of deposits"
+  },
+  "top_county_share": {
+   "value": 6.711719670485207,
+   "unit": "pct",
+   "as_of": "June 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "highest combined county deposit share: Yakima",
+   "estimate": true
+  },
+  "b_mkt_dep": {
+   "value": 2956184735.0,
+   "unit": "usd",
+   "as_of": "June 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "buyer deposits in the county table",
+   "estimate": true
+  },
+  "t_mkt_dep": {
+   "value": 624783743.0,
+   "unit": "usd",
+   "as_of": "June 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "target deposits in the county table",
+   "estimate": true
+  }
+ },
+ "counties": [
+  {
+   "fips": "53053",
+   "county": "Pierce",
+   "state": "WA",
+   "market": 29131513811.708206,
+   "buyer_dep": 1064226504.6,
+   "target_dep": 0.0,
+   "buyer_share": 3.6531795480270515,
+   "target_share": 0.0,
+   "combined_share": 3.6531795480270515,
+   "buyer_rank": 10,
+   "target_rank": null,
+   "combined_rank": 10,
+   "hhi_before": 874.221680547612,
+   "hhi_after": 874.221680547612,
+   "hhi_change": 0.0,
+   "competitors": 41,
+   "median_competitor": 196544475.5,
+   "cu_share": 35.551787245418495,
+   "overlap": false,
+   "buyer_alloc": true,
+   "target_alloc": true,
+   "leader_after": false,
+   "top3_after": false
+  },
+  {
+   "fips": "53033",
+   "county": "King",
+   "state": "WA",
+   "market": 129974055932.91696,
+   "buyer_dep": 945979115.2,
+   "target_dep": 0.0,
+   "buyer_share": 0.727821493612729,
+   "target_share": 0.0,
+   "combined_share": 0.727821493612729,
+   "buyer_rank": 18,
+   "target_rank": null,
+   "combined_rank": 18,
+   "hhi_before": 1118.9071213892692,
+   "hhi_after": 1118.9071213892692,
+   "hhi_change": 0.0,
+   "competitors": 62,
+   "median_competitor": 176455349.0,
+   "cu_share": 19.806486570061153,
+   "overlap": false,
+   "buyer_alloc": true,
+   "target_alloc": true,
+   "leader_after": false,
+   "top3_after": false
+  },
+  {
+   "fips": "53067",
+   "county": "Thurston",
+   "state": "WA",
+   "market": 9960179492.441397,
+   "buyer_dep": 236494778.8,
+   "target_dep": 0.0,
+   "buyer_share": 2.3744027803863546,
+   "target_share": 0.0,
+   "combined_share": 2.3744027803863546,
+   "buyer_rank": 15,
+   "target_rank": null,
+   "combined_rank": 15,
+   "hhi_before": 589.9044892440836,
+   "hhi_after": 589.9044892440836,
+   "hhi_change": 0.0,
+   "competitors": 28,
+   "median_competitor": 259747000.0,
+   "cu_share": 46.429118028955095,
+   "overlap": false,
+   "buyer_alloc": true,
+   "target_alloc": true,
+   "leader_after": false,
+   "top3_after": false
+  },
+  {
+   "fips": "53061",
+   "county": "Snohomish",
+   "state": "WA",
+   "market": 29033828094.756393,
+   "buyer_dep": 709484336.4,
+   "target_dep": 0.0,
+   "buyer_share": 2.443647231376062,
+   "target_share": 0.0,
+   "combined_share": 2.443647231376062,
+   "buyer_rank": 11,
+   "target_rank": null,
+   "combined_rank": 11,
+   "hhi_before": 870.1249568972975,
+   "hhi_after": 870.1249568972975,
+   "hhi_change": 0.0,
+   "competitors": 37,
+   "median_competitor": 234467000.0,
+   "cu_share": 30.772346194231186,
+   "overlap": false,
+   "buyer_alloc": true,
+   "target_alloc": true,
+   "leader_after": false,
+   "top3_after": false
+  },
+  {
+   "fips": "53077",
+   "county": "Yakima",
+   "state": "WA",
+   "market": 6205898276.189802,
+   "buyer_dep": 0.0,
+   "target_dep": 416522495.3333333,
+   "buyer_share": 0.0,
+   "target_share": 6.711719670485207,
+   "combined_share": 6.711719670485207,
+   "buyer_rank": null,
+   "target_rank": 6,
+   "combined_rank": 6,
+   "hhi_before": 814.7612572563478,
+   "hhi_after": 814.7612572563478,
+   "hhi_change": 0.0,
+   "competitors": 19,
+   "median_competitor": 228502000.0,
+   "cu_share": 35.69349959680285,
+   "overlap": false,
+   "buyer_alloc": true,
+   "target_alloc": true,
+   "leader_after": false,
+   "top3_after": false
+  },
+  {
+   "fips": "53007",
+   "county": "Chelan",
+   "state": "WA",
+   "market": 2981577085.021739,
+   "buyer_dep": 0.0,
+   "target_dep": 104130623.83333333,
+   "buyer_share": 0.0,
+   "target_share": 3.4924679410921247,
+   "combined_share": 3.4924679410921247,
+   "buyer_rank": null,
+   "target_rank": 9,
+   "combined_rank": 9,
+   "hhi_before": 2145.0710723869843,
+   "hhi_after": 2145.0710723869843,
+   "hhi_change": 0.0,
+   "competitors": 12,
+   "median_competitor": 139567230.59420288,
+   "cu_share": 12.854441595594187,
+   "overlap": false,
+   "buyer_alloc": true,
+   "target_alloc": true,
+   "leader_after": false,
+   "top3_after": false
+  },
+  {
+   "fips": "53025",
+   "county": "Grant",
+   "state": "WA",
+   "market": 2397488791.192948,
+   "buyer_dep": 0.0,
+   "target_dep": 104130623.83333333,
+   "buyer_share": 0.0,
+   "target_share": 4.343320570083657,
+   "combined_share": 4.343320570083657,
+   "buyer_rank": null,
+   "target_rank": 12,
+   "combined_rank": 12,
+   "hhi_before": 1048.1110217844846,
+   "hhi_after": 1048.1110217844846,
+   "hhi_change": 0.0,
+   "competitors": 13,
+   "median_competitor": 144655000.0,
+   "cu_share": 26.888292181428085,
+   "overlap": false,
+   "buyer_alloc": true,
+   "target_alloc": true,
+   "leader_after": false,
+   "top3_after": false
+  }
+ ],
+ "cu_allocation": [
+  {
+   "fips": "53053",
+   "cu": "5536",
+   "branches_in_county": 3,
+   "branches_total": 393,
+   "weight": 0.007633587786259542,
+   "shares_total": 173548340108.0,
+   "allocated": 1324796489.3740458
+  },
+  {
+   "fips": "53053",
+   "cu": "5913",
+   "branches_in_county": 2,
+   "branches_total": 78,
+   "weight": 0.02564102564102564,
+   "shares_total": 11472166678.0,
+   "allocated": 294158119.94871795
+  },
+  {
+   "fips": "53053",
+   "cu": "7748",
+   "branches_in_county": 1,
+   "branches_total": 4,
+   "weight": 0.25,
+   "shares_total": 329229659.0,
+   "allocated": 82307414.75
+  },
+  {
+   "fips": "53053",
+   "cu": "9373",
+   "branches_in_county": 8,
+   "branches_total": 12,
+   "weight": 0.6666666666666666,
+   "shares_total": 585095480.0,
+   "allocated": 390063653.3333333
+  },
+  {
+   "fips": "53053",
+   "cu": "11949",
+   "branches_in_county": 1,
+   "branches_total": 1,
+   "weight": 1.0,
+   "shares_total": 26444418.0,
+   "allocated": 26444418.0
+  },
+  {
+   "fips": "53053",
+   "cu": "60042",
+   "branches_in_county": 3,
+   "branches_total": 25,
+   "weight": 0.12,
+   "shares_total": 4573629823.0,
+   "allocated": 548835578.76
+  },
+  {
+   "fips": "53053",
+   "cu": "60059",
+   "branches_in_county": 1,
+   "branches_total": 6,
+   "weight": 0.16666666666666666,
+   "shares_total": 585118341.0,
+   "allocated": 97519723.5
+  },
+  {
+   "fips": "53053",
+   "cu": "62604",
+   "branches_in_county": 9,
+   "branches_total": 71,
+   "weight": 0.1267605633802817,
+   "shares_total": 25912369002.0,
+   "allocated": 3284666493.2112675
+  },
+  {
+   "fips": "53053",
+   "cu": "66331",
+   "branches_in_county": 9,
+   "branches_total": 25,
+   "weight": 0.36,
+   "shares_total": 2956184735.0,
+   "allocated": 1064226504.6
+  },
+  {
+   "fips": "53053",
+   "cu": "66399",
+   "branches_in_county": 10,
+   "branches_total": 30,
+   "weight": 0.3333333333333333,
+   "shares_total": 2585860875.0,
+   "allocated": 861953625.0
+  },
+  {
+   "fips": "53053",
+   "cu": "68196",
+   "branches_in_county": 3,
+   "branches_total": 12,
+   "weight": 0.25,
+   "shares_total": 1051236609.0,
+   "allocated": 262809152.25
+  },
+  {
+   "fips": "53053",
+   "cu": "68223",
+   "branches_in_county": 1,
+   "branches_total": 4,
+   "weight": 0.25,
+   "shares_total": 786177902.0,
+   "allocated": 196544475.5
+  },
+  {
+   "fips": "53053",
+   "cu": "68229",
+   "branches_in_county": 1,
+   "branches_total": 1,
+   "weight": 1.0,
+   "shares_total": 103142109.0,
+   "allocated": 103142109.0
+  },
+  {
+   "fips": "53053",
+   "cu": "68271",
+   "branches_in_county": 2,
+   "branches_total": 35,
+   "weight": 0.05714285714285714,
+   "shares_total": 3823647494.0,
+   "allocated": 218494142.5142857
+  },
+  {
+   "fips": "53053",
+   "cu": "68278",
+   "branches_in_county": 2,
+   "branches_total": 46,
+   "weight": 0.043478260869565216,
+   "shares_total": 5619238354.0,
+   "allocated": 244314711.04347825
+  },
+  {
+   "fips": "53053",
+   "cu": "68298",
+   "branches_in_county": 6,
+   "branches_total": 6,
+   "weight": 1.0,
+   "shares_total": 649711707.0,
+   "allocated": 649711707.0
+  },
+  {
+   "fips": "53053",
+   "cu": "68315",
+   "branches_in_county": 1,
+   "branches_total": 8,
+   "weight": 0.125,
+   "shares_total": 904442048.0,
+   "allocated": 113055256.0
+  },
+  {
+   "fips": "53053",
+   "cu": "68371",
+   "branches_in_county": 1,
+   "branches_total": 1,
+   "weight": 1.0,
+   "shares_total": 48913867.0,
+   "allocated": 48913867.0
+  },
+  {
+   "fips": "53053",
+   "cu": "68576",
+   "branches_in_county": 3,
+   "branches_total": 13,
+   "weight": 0.23076923076923078,
+   "shares_total": 2262027265.0,
+   "allocated": 522006291.9230769
+  },
+  {
+   "fips": "53053",
+   "cu": "68747",
+   "branches_in_county": 1,
+   "branches_total": 1,
+   "weight": 1.0,
+   "shares_total": 22810079.0,
+   "allocated": 22810079.0
+  },
+  {
+   "fips": "53033",
+   "cu": "566",
+   "branches_in_county": 1,
+   "branches_total": 36,
+   "weight": 0.027777777777777776,
+   "shares_total": 3379197960.0,
+   "allocated": 93866610.0
+  },
+  {
+   "fips": "53033",
+   "cu": "1788",
+   "branches_in_county": 1,
+   "branches_total": 1,
+   "weight": 1.0,
+   "shares_total": 52655310.0,
+   "allocated": 52655310.0
+  },
+  {
+   "fips": "53033",
+   "cu": "5913",
+   "branches_in_county": 12,
+   "branches_total": 78,
+   "weight": 0.15384615384615385,
+   "shares_total": 11472166678.0,
+   "allocated": 1764948719.6923077
+  },
+  {
+   "fips": "53033",
+   "cu": "7748",
+   "branches_in_county": 1,
+   "branches_total": 4,
+   "weight": 0.25,
+   "shares_total": 329229659.0,
+   "allocated": 82307414.75
+  },
+  {
+   "fips": "53033",
+   "cu": "8100",
+   "branches_in_county": 1,
+   "branches_total": 2,
+   "weight": 0.5,
+   "shares_total": 114105513.0,
+   "allocated": 57052756.5
+  },
+  {
+   "fips": "53033",
+   "cu": "8854",
+   "branches_in_county": 1,
+   "branches_total": 15,
+   "weight": 0.06666666666666667,
+   "shares_total": 387274921.0,
+   "allocated": 25818328.066666666
+  },
+  {
+   "fips": "53033",
+   "cu": "13649",
+   "branches_in_county": 1,
+   "branches_total": 3,
+   "weight": 0.3333333333333333,
+   "shares_total": 143967921.0,
+   "allocated": 47989307.0
+  },
+  {
+   "fips": "53033",
+   "cu": "16178",
+   "branches_in_county": 1,
+   "branches_total": 1,
+   "weight": 1.0,
+   "shares_total": 84552438.0,
+   "allocated": 84552438.0
+  },
+  {
+   "fips": "53033",
+   "cu": "23521",
+   "branches_in_county": 8,
+   "branches_total": 56,
+   "weight": 0.14285714285714285,
+   "shares_total": 24186359029.0,
+   "allocated": 3455194147.0
+  },
+  {
+   "fips": "53033",
+   "cu": "24235",
+   "branches_in_county": 1,
+   "branches_total": 27,
+   "weight": 0.037037037037037035,
+   "shares_total": 1464066945.0,
+   "allocated": 54224701.666666664
+  },
+  {
+   "fips": "53033",
+   "cu": "24382",
+   "branches_in_county": 1,
+   "branches_total": 30,
+   "weight": 0.03333333333333333,
+   "shares_total": 3517137085.0,
+   "allocated": 117237902.83333333
+  },
+  {
+   "fips": "53033",
+   "cu": "24877",
+   "branches_in_county": 1,
+   "branches_total": 17,
+   "weight": 0.058823529411764705,
+   "shares_total": 2287300783.0,
+   "allocated": 134547104.88235295
+  },
+  {
+   "fips": "53033",
+   "cu": "60042",
+   "branches_in_county": 4,
+   "branches_total": 25,
+   "weight": 0.16,
+   "shares_total": 4573629823.0,
+   "allocated": 731780771.68
+  },
+  {
+   "fips": "53033",
+   "cu": "62604",
+   "branches_in_county": 38,
+   "branches_total": 71,
+   "weight": 0.5352112676056338,
+   "shares_total": 25912369002.0,
+   "allocated": 13868591860.225351
+  },
+  {
+   "fips": "53033",
+   "cu": "66331",
+   "branches_in_county": 8,
+   "branches_total": 25,
+   "weight": 0.32,
+   "shares_total": 2956184735.0,
+   "allocated": 945979115.2
+  },
+  {
+   "fips": "53033",
+   "cu": "66349",
+   "branches_in_county": 4,
+   "branches_total": 4,
+   "weight": 1.0,
+   "shares_total": 1012593232.0,
+   "allocated": 1012593232.0
+  },
+  {
+   "fips": "53033",
+   "cu": "66399",
+   "branches_in_county": 6,
+   "branches_total": 30,
+   "weight": 0.2,
+   "shares_total": 2585860875.0,
+   "allocated": 517172175.0
+  },
+  {
+   "fips": "53033",
+   "cu": "67201",
+   "branches_in_county": 1,
+   "branches_total": 1,
+   "weight": 1.0,
+   "shares_total": 96397796.0,
+   "allocated": 96397796.0
+  },
+  {
+   "fips": "53033",
+   "cu": "68196",
+   "branches_in_county": 2,
+   "branches_total": 12,
+   "weight": 0.16666666666666666,
+   "shares_total": 1051236609.0,
+   "allocated": 175206101.5
+  },
+  {
+   "fips": "53033",
+   "cu": "68204",
+   "branches_in_county": 3,
+   "branches_total": 4,
+   "weight": 0.75,
+   "shares_total": 236939462.0,
+   "allocated": 177704596.5
+  },
+  {
+   "fips": "53033",
+   "cu": "68223",
+   "branches_in_county": 2,
+   "branches_total": 4,
+   "weight": 0.5,
+   "shares_total": 786177902.0,
+   "allocated": 393088951.0
+  },
+  {
+   "fips": "53033",
+   "cu": "68273",
+   "branches_in_county": 1,
+   "branches_total": 1,
+   "weight": 1.0,
+   "shares_total": 18887862.0,
+   "allocated": 18887862.0
+  },
+  {
+   "fips": "53033",
+   "cu": "68278",
+   "branches_in_county": 4,
+   "branches_total": 46,
+   "weight": 0.08695652173913043,
+   "shares_total": 5619238354.0,
+   "allocated": 488629422.0869565
+  },
+  {
+   "fips": "53033",
+   "cu": "68293",
+   "branches_in_county": 2,
+   "branches_total": 2,
+   "weight": 1.0,
+   "shares_total": 88384990.0,
+   "allocated": 88384990.0
+  },
+  {
+   "fips": "53033",
+   "cu": "68315",
+   "branches_in_county": 5,
+   "branches_total": 8,
+   "weight": 0.625,
+   "shares_total": 904442048.0,
+   "allocated": 565276280.0
+  },
+  {
+   "fips": "53033",
+   "cu": "68517",
+   "branches_in_county": 8,
+   "branches_total": 9,
+   "weight": 0.8888888888888888,
+   "shares_total": 701591793.0,
+   "allocated": 623637149.3333334
+  },
+  {
+   "fips": "53033",
+   "cu": "68609",
+   "branches_in_county": 1,
+   "branches_total": 8,
+   "weight": 0.125,
+   "shares_total": 556551120.0,
+   "allocated": 69568890.0
+  },
+  {
+   "fips": "53067",
+   "cu": "5536",
+   "branches_in_county": 1,
+   "branches_total": 393,
+   "weight": 0.002544529262086514,
+   "shares_total": 173548340108.0,
+   "allocated": 441598829.7913486
+  },
+  {
+   "fips": "53067",
+   "cu": "5913",
+   "branches_in_county": 1,
+   "branches_total": 78,
+   "weight": 0.01282051282051282,
+   "shares_total": 11472166678.0,
+   "allocated": 147079059.97435898
+  },
+  {
+   "fips": "53067",
+   "cu": "9373",
+   "branches_in_county": 4,
+   "branches_total": 12,
+   "weight": 0.3333333333333333,
+   "shares_total": 585095480.0,
+   "allocated": 195031826.66666666
+  },
+  {
+   "fips": "53067",
+   "cu": "60042",
+   "branches_in_county": 7,
+   "branches_total": 25,
+   "weight": 0.28,
+   "shares_total": 4573629823.0,
+   "allocated": 1280616350.44
+  },
+  {
+   "fips": "53067",
+   "cu": "60059",
+   "branches_in_county": 5,
+   "branches_total": 6,
+   "weight": 0.8333333333333334,
+   "shares_total": 585118341.0,
+   "allocated": 487598617.5
+  },
+  {
+   "fips": "53067",
+   "cu": "62604",
+   "branches_in_county": 1,
+   "branches_total": 71,
+   "weight": 0.014084507042253521,
+   "shares_total": 25912369002.0,
+   "allocated": 364962943.69014084
+  },
+  {
+   "fips": "53067",
+   "cu": "66331",
+   "branches_in_county": 2,
+   "branches_total": 25,
+   "weight": 0.08,
+   "shares_total": 2956184735.0,
+   "allocated": 236494778.8
+  },
+  {
+   "fips": "53067",
+   "cu": "66399",
+   "branches_in_county": 2,
+   "branches_total": 30,
+   "weight": 0.06666666666666667,
+   "shares_total": 2585860875.0,
+   "allocated": 172390725.0
+  },
+  {
+   "fips": "53067",
+   "cu": "68271",
+   "branches_in_county": 8,
+   "branches_total": 35,
+   "weight": 0.22857142857142856,
+   "shares_total": 3823647494.0,
+   "allocated": 873976570.0571429
+  },
+  {
+   "fips": "53067",
+   "cu": "68278",
+   "branches_in_county": 1,
+   "branches_total": 46,
+   "weight": 0.021739130434782608,
+   "shares_total": 5619238354.0,
+   "allocated": 122157355.52173913
+  },
+  {
+   "fips": "53067",
+   "cu": "68328",
+   "branches_in_county": 1,
+   "branches_total": 1,
+   "weight": 1.0,
+   "shares_total": 114358926.0,
+   "allocated": 114358926.0
+  },
+  {
+   "fips": "53067",
+   "cu": "68331",
+   "branches_in_county": 2,
+   "branches_total": 2,
+   "weight": 1.0,
+   "shares_total": 51225012.0,
+   "allocated": 51225012.0
+  },
+  {
+   "fips": "53067",
+   "cu": "68546",
+   "branches_in_county": 2,
+   "branches_total": 2,
+   "weight": 1.0,
+   "shares_total": 67363607.0,
+   "allocated": 67363607.0
+  },
+  {
+   "fips": "53067",
+   "cu": "68609",
+   "branches_in_county": 1,
+   "branches_total": 8,
+   "weight": 0.125,
+   "shares_total": 556551120.0,
+   "allocated": 69568890.0
+  },
+  {
+   "fips": "53061",
+   "cu": "5536",
+   "branches_in_county": 3,
+   "branches_total": 393,
+   "weight": 0.007633587786259542,
+   "shares_total": 173548340108.0,
+   "allocated": 1324796489.3740458
+  },
+  {
+   "fips": "53061",
+   "cu": "5913",
+   "branches_in_county": 7,
+   "branches_total": 78,
+   "weight": 0.08974358974358974,
+   "shares_total": 11472166678.0,
+   "allocated": 1029553419.8205128
+  },
+  {
+   "fips": "53061",
+   "cu": "7748",
+   "branches_in_county": 1,
+   "branches_total": 4,
+   "weight": 0.25,
+   "shares_total": 329229659.0,
+   "allocated": 82307414.75
+  },
+  {
+   "fips": "53061",
+   "cu": "12847",
+   "branches_in_county": 1,
+   "branches_total": 1,
+   "weight": 1.0,
+   "shares_total": 17967989.0,
+   "allocated": 17967989.0
+  },
+  {
+   "fips": "53061",
+   "cu": "60042",
+   "branches_in_county": 1,
+   "branches_total": 25,
+   "weight": 0.04,
+   "shares_total": 4573629823.0,
+   "allocated": 182945192.92
+  },
+  {
+   "fips": "53061",
+   "cu": "62604",
+   "branches_in_county": 12,
+   "branches_total": 71,
+   "weight": 0.16901408450704225,
+   "shares_total": 25912369002.0,
+   "allocated": 4379555324.281691
+  },
+  {
+   "fips": "53061",
+   "cu": "66331",
+   "branches_in_county": 6,
+   "branches_total": 25,
+   "weight": 0.24,
+   "shares_total": 2956184735.0,
+   "allocated": 709484336.4
+  },
+  {
+   "fips": "53061",
+   "cu": "66399",
+   "branches_in_county": 1,
+   "branches_total": 30,
+   "weight": 0.03333333333333333,
+   "shares_total": 2585860875.0,
+   "allocated": 86195362.5
+  },
+  {
+   "fips": "53061",
+   "cu": "67262",
+   "branches_in_county": 5,
+   "branches_total": 6,
+   "weight": 0.8333333333333334,
+   "shares_total": 275874807.0,
+   "allocated": 229895672.5
+  },
+  {
+   "fips": "53061",
+   "cu": "68222",
+   "branches_in_county": 1,
+   "branches_total": 1,
+   "weight": 1.0,
+   "shares_total": 47499405.0,
+   "allocated": 47499405.0
+  },
+  {
+   "fips": "53061",
+   "cu": "68223",
+   "branches_in_county": 1,
+   "branches_total": 4,
+   "weight": 0.25,
+   "shares_total": 786177902.0,
+   "allocated": 196544475.5
+  },
+  {
+   "fips": "53061",
+   "cu": "68253",
+   "branches_in_county": 2,
+   "branches_total": 2,
+   "weight": 1.0,
+   "shares_total": 133911631.0,
+   "allocated": 133911631.0
+  },
+  {
+   "fips": "53061",
+   "cu": "68278",
+   "branches_in_county": 2,
+   "branches_total": 46,
+   "weight": 0.043478260869565216,
+   "shares_total": 5619238354.0,
+   "allocated": 244314711.04347825
+  },
+  {
+   "fips": "53061",
+   "cu": "68315",
+   "branches_in_county": 1,
+   "branches_total": 8,
+   "weight": 0.125,
+   "shares_total": 904442048.0,
+   "allocated": 113055256.0
+  },
+  {
+   "fips": "53061",
+   "cu": "68517",
+   "branches_in_county": 1,
+   "branches_total": 9,
+   "weight": 0.1111111111111111,
+   "shares_total": 701591793.0,
+   "allocated": 77954643.66666667
+  },
+  {
+   "fips": "53061",
+   "cu": "68622",
+   "branches_in_county": 1,
+   "branches_total": 1,
+   "weight": 1.0,
+   "shares_total": 78408771.0,
+   "allocated": 78408771.0
+  },
+  {
+   "fips": "53077",
+   "cu": "24802",
+   "branches_in_county": 2,
+   "branches_total": 44,
+   "weight": 0.045454545454545456,
+   "shares_total": 1749405241.0,
+   "allocated": 79518420.04545455
+  },
+  {
+   "fips": "53077",
+   "cu": "60042",
+   "branches_in_county": 2,
+   "branches_total": 25,
+   "weight": 0.08,
+   "shares_total": 4573629823.0,
+   "allocated": 365890385.84
+  },
+  {
+   "fips": "53077",
+   "cu": "63194",
+   "branches_in_county": 2,
+   "branches_total": 66,
+   "weight": 0.030303030303030304,
+   "shares_total": 14218798660.0,
+   "allocated": 430872686.6666667
+  },
+  {
+   "fips": "53077",
+   "cu": "68061",
+   "branches_in_county": 4,
+   "branches_total": 6,
+   "weight": 0.6666666666666666,
+   "shares_total": 624783743.0,
+   "allocated": 416522495.3333333
+  },
+  {
+   "fips": "53077",
+   "cu": "68239",
+   "branches_in_county": 4,
+   "branches_total": 23,
+   "weight": 0.17391304347826086,
+   "shares_total": 2545933053.0,
+   "allocated": 442770965.73913044
+  },
+  {
+   "fips": "53077",
+   "cu": "68278",
+   "branches_in_county": 3,
+   "branches_total": 46,
+   "weight": 0.06521739130434782,
+   "shares_total": 5619238354.0,
+   "allocated": 366472066.5652174
+  },
+  {
+   "fips": "53077",
+   "cu": "68315",
+   "branches_in_county": 1,
+   "branches_total": 8,
+   "weight": 0.125,
+   "shares_total": 904442048.0,
+   "allocated": 113055256.0
+  },
+  {
+   "fips": "53007",
+   "cu": "66841",
+   "branches_in_county": 1,
+   "branches_total": 24,
+   "weight": 0.041666666666666664,
+   "shares_total": 3767450536.0,
+   "allocated": 156977105.66666666
+  },
+  {
+   "fips": "53007",
+   "cu": "68061",
+   "branches_in_county": 1,
+   "branches_total": 6,
+   "weight": 0.16666666666666666,
+   "shares_total": 624783743.0,
+   "allocated": 104130623.83333333
+  },
+  {
+   "fips": "53007",
+   "cu": "68278",
+   "branches_in_county": 1,
+   "branches_total": 46,
+   "weight": 0.021739130434782608,
+   "shares_total": 5619238354.0,
+   "allocated": 122157355.52173913
+  },
+  {
+   "fips": "53025",
+   "cu": "10904",
+   "branches_in_county": 2,
+   "branches_total": 2,
+   "weight": 1.0,
+   "shares_total": 88635704.0,
+   "allocated": 88635704.0
+  },
+  {
+   "fips": "53025",
+   "cu": "67264",
+   "branches_in_county": 2,
+   "branches_total": 27,
+   "weight": 0.07407407407407407,
+   "shares_total": 1613286512.0,
+   "allocated": 119502704.5925926
+  },
+  {
+   "fips": "53025",
+   "cu": "68061",
+   "branches_in_county": 1,
+   "branches_total": 6,
+   "weight": 0.16666666666666666,
+   "shares_total": 624783743.0,
+   "allocated": 104130623.83333333
+  },
+  {
+   "fips": "53025",
+   "cu": "68203",
+   "branches_in_county": 2,
+   "branches_total": 53,
+   "weight": 0.03773584905660377,
+   "shares_total": 5570761186.0,
+   "allocated": 210217403.245283
+  },
+  {
+   "fips": "53025",
+   "cu": "68278",
+   "branches_in_county": 1,
+   "branches_total": 46,
+   "weight": 0.021739130434782608,
+   "shares_total": 5619238354.0,
+   "allocated": 122157355.52173913
+  }
+ ],
+ "proximity": {
+  "method": "branches in the same ZIP code",
+  "pairs": []
+ },
+ "method": {
+  "cu_allocation": "Credit unions don\u2019t report deposits by branch, so each one\u2019s total (Sept. 30, 2026) is split across counties by its number of branches in each. Census population figures, the usual weights, weren\u2019t reachable for this draft.",
+  "bank_deposits": "Bank deposits by county come from the FDIC branch survey of June 30, 2026, for every bank in each county.",
+  "vintage": "County deposits are June 30, 2026 (bank branches) and Sept. 30, 2026 (credit unions); balance-sheet figures are Sept. 30, 2026."
+ }
+}

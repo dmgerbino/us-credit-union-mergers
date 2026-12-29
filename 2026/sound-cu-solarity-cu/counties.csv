@@ -1,0 +1,8 @@
+fips,county,state,market_deposits,buyer_deposits,target_deposits,buyer_share,target_share,combined_share,combined_rank,hhi_before,hhi_after,hhi_change,competitors,credit_union_share,credit_union_figures_allocated
+53053,Pierce,WA,29131513812,1064226505,0,3.653,0.0,3.653,10,874,874,0,41,35.552,yes
+53033,King,WA,129974055933,945979115,0,0.728,0.0,0.728,18,1119,1119,0,62,19.806,yes
+53067,Thurston,WA,9960179492,236494779,0,2.374,0.0,2.374,15,590,590,0,28,46.429,yes
+53061,Snohomish,WA,29033828095,709484336,0,2.444,0.0,2.444,11,870,870,0,37,30.772,yes
+53077,Yakima,WA,6205898276,0,416522495,0.0,6.712,6.712,6,815,815,0,19,35.693,yes
+53007,Chelan,WA,2981577085,0,104130624,0.0,3.492,3.492,9,2145,2145,0,12,12.854,yes
+53025,Grant,WA,2397488791,0,104130624,0.0,4.343,4.343,12,1048,1048,0,13,26.888,yes

@@ -1,0 +1,1081 @@
+{
+ "slug": "minnesota-power-employees-cu-first-national-bank-of-proctor",
+ "deal": {
+  "slug": "minnesota-power-employees-cu-first-national-bank-of-proctor",
+  "site": "cu",
+  "track": "cu_bank",
+  "announced": "2026-12-09",
+  "buyer": {
+   "name": "Minnesota Power Employees Credit Union",
+   "short": "MPECU",
+   "cu_number": 60377,
+   "city": "Duluth",
+   "state": "MN"
+  },
+  "target": {
+   "name": "The First National Bank of Proctor",
+   "short": "FNB Proctor",
+   "hc": "none (no holding company on file)",
+   "cert": 5232,
+   "city": "Proctor",
+   "state": "MN"
+  },
+  "price": null,
+  "price_text": "Not disclosed; all cash.",
+  "consideration": "cash (amount not disclosed)",
+  "structure": "The credit union buys the bank for cash.",
+  "expected_close": "By the third quarter of 2027",
+  "approvals": "Regulators and the bank's shareholders.",
+  "retention": "The credit union goes from three branches to four.",
+  "advisors": "Credit union: McQueen Financial Advisors. No advisor named for the bank.",
+  "sources": [
+   [
+    "Banking Dive",
+    "https://www.bankingdive.com/news/minnesota-credit-union-to-buy-in-state-bank/877237/"
+   ]
+  ],
+  "stated": {
+   "buyer_assets_m": 163,
+   "target_assets_m": 36
+  },
+  "flags": [
+   "The credit union's own release was not found; terms come from Banking Dive."
+  ]
+ },
+ "meta": {
+  "buyer": {
+   "trend": [
+    {
+     "q": "Q4 2024",
+     "roa": null,
+     "cof": null,
+     "nim": null
+    },
+    {
+     "q": "Q1 2025",
+     "roa": 1.3343261522204155,
+     "cof": 2.4155233735670154,
+     "nim": 3.173860252342267
+    },
+    {
+     "q": "Q2 2025",
+     "roa": 1.1904648952570616,
+     "cof": 2.2029790960710063,
+     "nim": 3.5003484567500207
+    },
+    {
+     "q": "Q3 2025",
+     "roa": 0.6286190907311173,
+     "cof": 2.2826660119175965,
+     "nim": 3.5199218857134706
+    },
+    {
+     "q": "Q4 2025",
+     "roa": 1.5941559660203743,
+     "cof": 2.330142450988199,
+     "nim": 3.5532918305421255
+    },
+    {
+     "q": "Q1 2026",
+     "roa": 1.3077769001401502,
+     "cof": 2.3235001873539276,
+     "nim": 3.2177076583578503
+    },
+    {
+     "q": "Q2 2026",
+     "roa": 1.3161789174440923,
+     "cof": 2.113557735845892,
+     "nim": 3.2724114757363463
+    },
+    {
+     "q": "Q3 2026",
+     "roa": 1.6124069340196414,
+     "cof": 2.0051637616948863,
+     "nim": 3.4889859943756854
+    }
+   ],
+   "name": "MINNESOTA POWER EMPLOYEES",
+   "cu_number": 60377,
+   "cu_type": "state",
+   "low_income": false,
+   "ncua_url": "https://mapping.ncua.gov/ResearchCreditUnion.aspx?charter=60377",
+   "rssd": "89292"
+  },
+  "target": {
+   "trend": [
+    {
+     "q": "Q4 2024",
+     "nim": 3.57,
+     "roa": 0.37,
+     "cof": 0.69
+    },
+    {
+     "q": "Q1 2025",
+     "nim": 3.46,
+     "roa": 0.56,
+     "cof": 0.77
+    },
+    {
+     "q": "Q2 2025",
+     "nim": 3.51,
+     "roa": 0.46,
+     "cof": 0.87
+    },
+    {
+     "q": "Q3 2025",
+     "nim": 3.74,
+     "roa": 0.77,
+     "cof": 0.88
+    },
+    {
+     "q": "Q4 2025",
+     "nim": 3.61,
+     "roa": 0,
+     "cof": 0.91
+    },
+    {
+     "q": "Q1 2026",
+     "nim": 3.38,
+     "roa": 0.59,
+     "cof": 0.88
+    },
+    {
+     "q": "Q2 2026",
+     "nim": 3.7,
+     "roa": 0.55,
+     "cof": 0.9
+    },
+    {
+     "q": "Q3 2026",
+     "nim": 3.84,
+     "roa": 0.91,
+     "cof": 0.96
+    }
+   ],
+   "name": "FIRST NB OF PROCTOR",
+   "rssd": null,
+   "hc_rssd": null,
+   "hc_name": "",
+   "cert": 5232,
+   "fdic_url": "https://banks.data.fdic.gov/bankfind-suite/bankfind/details/5232",
+   "api_url": "https://api.fdic.gov/banks/financials?filters=CERT:5232"
+  }
+ },
+ "facts": {
+  "b_assets": {
+   "value": 162921371.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance"
+  },
+  "b_loans": {
+   "value": 115221894.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance"
+  },
+  "b_deposits": {
+   "value": 136313569.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance",
+   "note": "total shares and deposits"
+  },
+  "b_net_worth": {
+   "value": 24399503.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance"
+  },
+  "b_nw_ratio": {
+   "value": 14.98,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "ratio"
+  },
+  "b_members": {
+   "value": 4827.0,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance"
+  },
+  "b_employees": {
+   "value": 20.0,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance",
+   "note": "full-time plus part-time employees"
+  },
+  "b_delinq_ratio": {
+   "value": 1.9734504624615874,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "ratio",
+   "note": "loans two or more months delinquent, over total loans"
+  },
+  "b_acl": {
+   "value": 1479554.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance"
+  },
+  "b_mbl": {
+   "value": 48237485.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance",
+   "note": "net member business loan balance"
+  },
+  "b_business_loans": {
+   "value": 0.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance",
+   "note": "total business loans outstanding"
+  },
+  "b_first_mortgage": {
+   "value": 0.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance"
+  },
+  "b_ni_q": {
+   "value": 654760.0,
+   "unit": "usd",
+   "as_of": "Q3 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "quarter",
+   "note": "year-to-date Sept. 30 minus year-to-date June 30"
+  },
+  "b_ni_ytd": {
+   "value": 1739565.0,
+   "unit": "usd",
+   "as_of": "Jan. 1 to Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "year to date"
+  },
+  "b_roa": {
+   "value": 1.6124069340196414,
+   "unit": "pct",
+   "as_of": "Q3 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "quarter, annualized",
+   "note": "quarterly net income x 4 over average assets"
+  },
+  "b_cof": {
+   "value": 2.0051637616948863,
+   "unit": "pct",
+   "as_of": "Q3 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "quarter, annualized",
+   "note": "quarterly interest and dividend expense x 4 over average shares and deposits"
+  },
+  "b_nim": {
+   "value": 3.4889859943756854,
+   "unit": "pct",
+   "as_of": "Q3 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "quarter, annualized",
+   "note": "quarterly net interest income x 4 over average assets"
+  },
+  "b_fee_per_member": {
+   "value": 39.80029003521856,
+   "unit": "usd",
+   "as_of": "Q3 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "quarter, annualized",
+   "note": "quarterly fee income x 4 per member"
+  },
+  "b_branches": {
+   "value": 3,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "balance",
+   "note": "NCUA branch list, offices with member services"
+  },
+  "b_member_growth": {
+   "value": -3.997613365155128,
+   "unit": "pct",
+   "as_of": "Dec. 31, 2024 to Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "change"
+  },
+  "b_asset_growth": {
+   "value": 1.713909275028036,
+   "unit": "pct",
+   "as_of": "Dec. 31, 2024 to Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "change"
+  },
+  "b_nw_ratio_2024": {
+   "value": 12.98,
+   "unit": "pct",
+   "as_of": "Dec. 31, 2024",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "ratio"
+  },
+  "t_assets": {
+   "value": 36319000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "balance"
+  },
+  "t_loans": {
+   "value": 14193000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "balance"
+  },
+  "t_deposits": {
+   "value": 33567000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "balance"
+  },
+  "t_equity": {
+   "value": 2695000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "balance"
+  },
+  "t_tier1": {
+   "value": 3061000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "balance"
+  },
+  "t_leverage": {
+   "value": 8.541451572397243,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "ratio"
+  },
+  "t_cblr": {
+   "value": 1,
+   "unit": "flag",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "flag"
+  },
+  "t_acl": {
+   "value": 94000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "balance"
+  },
+  "t_construction": {
+   "value": 454000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "balance"
+  },
+  "t_multifamily": {
+   "value": 0.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "balance"
+  },
+  "t_nonres_nonowner": {
+   "value": 1234000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "balance"
+  },
+  "t_nonres_owner": {
+   "value": 148000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "balance"
+  },
+  "t_resi": {
+   "value": 10991000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "balance",
+   "note": "1-4 family residential, including home equity lines"
+  },
+  "t_farmland": {
+   "value": 0.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "balance"
+  },
+  "t_ci": {
+   "value": 159000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "balance"
+  },
+  "t_consumer": {
+   "value": 1206000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "balance"
+  },
+  "t_ag": {
+   "value": 0.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "balance"
+  },
+  "t_cre": {
+   "value": 1688000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "balance",
+   "note": "construction + multifamily + non-owner-occupied nonfarm nonresidential"
+  },
+  "t_cap_base": {
+   "value": 3155000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "balance",
+   "note": "Tier 1 capital + allowance for credit losses"
+  },
+  "t_cre_ratio": {
+   "value": 53.50237717908083,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "ratio"
+  },
+  "t_cons_ratio": {
+   "value": 14.389857369255152,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "ratio"
+  },
+  "t_cre_headroom": {
+   "value": 7777000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "balance",
+   "note": "300% of capital base minus CRE"
+  },
+  "t_cons_headroom": {
+   "value": 2701000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "balance",
+   "note": "100% of capital base minus construction"
+  },
+  "t_cre_growth_36m": {
+   "value": 10.97961867192636,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2023 to Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "change"
+  },
+  "t_noncurrent_ratio": {
+   "value": 0.0,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "ratio",
+   "note": "loans 90+ days past due or nonaccrual, over total loans"
+  },
+  "t_brokered": {
+   "value": 0.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "balance"
+  },
+  "t_brokered_share": {
+   "value": 0.0,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "ratio"
+  },
+  "t_uninsured": {
+   "value": 3219000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "balance",
+   "note": "estimated uninsured deposits (RC-O memo 2)"
+  },
+  "t_uninsured_share": {
+   "value": 9.589775672535525,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "ratio"
+  },
+  "t_employees": {
+   "value": 7,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "balance"
+  },
+  "t_cof": {
+   "value": 0.96,
+   "unit": "pct",
+   "as_of": "Q3 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "quarter, annualized",
+   "note": "interest expense over average earning assets"
+  },
+  "t_nim": {
+   "value": 3.84,
+   "unit": "pct",
+   "as_of": "Q3 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "quarter, annualized"
+  },
+  "t_roa": {
+   "value": 0.91,
+   "unit": "pct",
+   "as_of": "Q3 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "quarter, annualized"
+  },
+  "t_ni_q": {
+   "value": 80000.0,
+   "unit": "usd",
+   "as_of": "Q3 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "quarter",
+   "note": "Q3 2026 net income: year-to-date Sept. 30 minus year-to-date June 30"
+  },
+  "t_ni_ytd": {
+   "value": 178000.0,
+   "unit": "usd",
+   "as_of": "Jan. 1 to Sept. 30, 2026",
+   "source": "https://api.fdic.gov/banks/financials?filters=CERT:5232",
+   "basis": "year to date"
+  },
+  "t_branches": {
+   "value": 1,
+   "unit": "count",
+   "as_of": "June 30, 2026",
+   "source": "https://api.fdic.gov/banks/sod?filters=CERT:5232%20AND%20YEAR:2026",
+   "basis": "balance",
+   "note": "Summary of Deposits offices"
+  },
+  "t_sod_deposits": {
+   "value": 31090000.0,
+   "unit": "usd",
+   "as_of": "June 30, 2026",
+   "source": "https://api.fdic.gov/banks/sod?filters=CERT:5232%20AND%20YEAR:2026",
+   "basis": "balance"
+  },
+  "comb_assets": {
+   "value": 199240371.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "buyer + target, before purchase accounting"
+  },
+  "share_assets": {
+   "value": 18.228735380140403,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "target share of combined assets"
+  },
+  "comb_loans": {
+   "value": 129414894.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "buyer + target, before purchase accounting"
+  },
+  "share_loans": {
+   "value": 10.967052988506872,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "target share of combined loans"
+  },
+  "comb_deposits": {
+   "value": 169880569.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "buyer + target, before purchase accounting"
+  },
+  "share_deposits": {
+   "value": 19.75917563591396,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "target share of combined deposits"
+  },
+  "comb_employees": {
+   "value": 27.0,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "buyer + target, before purchase accounting"
+  },
+  "share_employees": {
+   "value": 25.925925925925924,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "target share of combined employees"
+  },
+  "comb_branches": {
+   "value": 4,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "buyer + target, before purchase accounting"
+  },
+  "share_branches": {
+   "value": 25.0,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "target share of combined branches"
+  },
+  "comb_ni_q": {
+   "value": 734760.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "buyer + target, before purchase accounting"
+  },
+  "share_ni_q": {
+   "value": 10.88790897708095,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "target share of combined ni_q"
+  },
+  "pf_nw_ratio": {
+   "value": 12.414183491505378,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "credit union net worth / (CU assets + bank assets - cash paid + goodwill) = NW / (CU assets + bank assets - bank equity); the price does not change it because goodwill stays on the balance sheet",
+   "estimate": true
+  },
+  "nw_ratio_change": {
+   "value": -2.5658165084946223,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "pro forma minus current net worth ratio",
+   "estimate": true
+  },
+  "goodwill_high": {
+   "value": 1347500.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "goodwill if the price is one and a half times the bank book equity (price not disclosed)",
+   "estimate": true
+  },
+  "nw_ratio_ex_gw_high": {
+   "value": 11.728591155677739,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "pro forma ratio with goodwill at 1.5x book taken out of net worth, a proxy for the risk-based deduction",
+   "estimate": true
+  },
+  "t_commercial": {
+   "value": 1995000.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "bank commercial loans: C&I, construction, multifamily, nonfarm nonresidential, farmland and farm loans"
+  },
+  "mbl_cap": {
+   "value": 42699130.25,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "1.75 x credit union net worth"
+  },
+  "comb_mbl": {
+   "value": 50232485.0,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "credit union member business loans + bank commercial loans",
+   "estimate": true
+  },
+  "mbl_use": {
+   "value": 117.64287634406791,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "combined business loans over the 1.75x cap",
+   "estimate": true
+  },
+  "cof_gap": {
+   "value": 1.0451637616948863,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "credit union cost of funds minus bank cost of funds, Q3 2026 (definitions differ; see notes)"
+  },
+  "t_ni_annualized": {
+   "value": 237333.33333333334,
+   "unit": "usd",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "bank net income, Jan. 1 to Sept. 30, 2026, x 4/3",
+   "estimate": true
+  },
+  "b_low_income": {
+   "value": 0,
+   "unit": "flag",
+   "as_of": "Sept. 30, 2026",
+   "source": "https://ncua.gov/files/publications/analysis/call-report-data-2026-09.zip",
+   "basis": "flag"
+  },
+  "b_mbl_use": {
+   "value": 112.97065002863846,
+   "unit": "pct",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "credit union member business loans today over 1.75 x its net worth"
+  },
+  "n_counties": {
+   "value": 1,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "counties where either party has a branch"
+  },
+  "n_overlap": {
+   "value": 1,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "counties where both parties have a branch"
+  },
+  "n_lead_after": {
+   "value": 0,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "counties where the combined entity ranks first"
+  },
+  "n_top3_after": {
+   "value": 0,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "counties where the combined entity ranks in the top three"
+  },
+  "n_hhi_screen": {
+   "value": 0,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "counties with post-deal HHI above 1,800 and a change above 200"
+  },
+  "n_cu_heavy": {
+   "value": 1,
+   "unit": "count",
+   "as_of": "Sept. 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "counties where credit unions hold an estimated 25% or more of deposits"
+  },
+  "top_county_share": {
+   "value": 2.375436052491043,
+   "unit": "pct",
+   "as_of": "June 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "highest combined county deposit share: St. Louis",
+   "estimate": true
+  },
+  "b_mkt_dep": {
+   "value": 136313569.0,
+   "unit": "usd",
+   "as_of": "June 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "buyer deposits in the county table",
+   "estimate": true
+  },
+  "t_mkt_dep": {
+   "value": 31090000.0,
+   "unit": "usd",
+   "as_of": "June 30, 2026",
+   "source": "calc",
+   "basis": "calculated",
+   "note": "target deposits in the county table"
+  }
+ },
+ "counties": [
+  {
+   "fips": "27137",
+   "county": "St. Louis",
+   "state": "MN",
+   "market": 7047277438.78642,
+   "buyer_dep": 136313569.0,
+   "target_dep": 31090000.0,
+   "buyer_share": 1.9342727767430419,
+   "target_share": 0.44116327574800107,
+   "combined_share": 2.375436052491043,
+   "buyer_rank": 12,
+   "target_rank": 34,
+   "combined_rank": 12,
+   "hhi_before": 760.9238188191322,
+   "hhi_after": 762.6304790478885,
+   "hhi_change": 1.7066602287562773,
+   "competitors": 36,
+   "median_competitor": 88642951.5,
+   "cu_share": 27.854110411246303,
+   "overlap": true,
+   "buyer_alloc": true,
+   "target_alloc": false,
+   "leader_after": false,
+   "top3_after": false
+  }
+ ],
+ "cu_allocation": [
+  {
+   "fips": "27137",
+   "cu": "4708",
+   "branches_in_county": 4,
+   "branches_total": 4,
+   "weight": 1.0,
+   "shares_total": 58356026.0,
+   "allocated": 58356026.0
+  },
+  {
+   "fips": "27137",
+   "cu": "18473",
+   "branches_in_county": 3,
+   "branches_total": 8,
+   "weight": 0.375,
+   "shares_total": 256595819.0,
+   "allocated": 96223432.125
+  },
+  {
+   "fips": "27137",
+   "cu": "24362",
+   "branches_in_county": 2,
+   "branches_total": 34,
+   "weight": 0.058823529411764705,
+   "shares_total": 4329929803.0,
+   "allocated": 254701753.11764705
+  },
+  {
+   "fips": "27137",
+   "cu": "60164",
+   "branches_in_county": 1,
+   "branches_total": 1,
+   "weight": 1.0,
+   "shares_total": 86050903.0,
+   "allocated": 86050903.0
+  },
+  {
+   "fips": "27137",
+   "cu": "60207",
+   "branches_in_county": 3,
+   "branches_total": 3,
+   "weight": 1.0,
+   "shares_total": 136066902.0,
+   "allocated": 136066902.0
+  },
+  {
+   "fips": "27137",
+   "cu": "60216",
+   "branches_in_county": 3,
+   "branches_total": 12,
+   "weight": 0.25,
+   "shares_total": 969240723.0,
+   "allocated": 242310180.75
+  },
+  {
+   "fips": "27137",
+   "cu": "60242",
+   "branches_in_county": 2,
+   "branches_total": 2,
+   "weight": 1.0,
+   "shares_total": 50757463.0,
+   "allocated": 50757463.0
+  },
+  {
+   "fips": "27137",
+   "cu": "60377",
+   "branches_in_county": 3,
+   "branches_total": 3,
+   "weight": 1.0,
+   "shares_total": 136313569.0,
+   "allocated": 136313569.0
+  },
+  {
+   "fips": "27137",
+   "cu": "60689",
+   "branches_in_county": 4,
+   "branches_total": 5,
+   "weight": 0.8,
+   "shares_total": 105069070.0,
+   "allocated": 84055256.0
+  },
+  {
+   "fips": "27137",
+   "cu": "60750",
+   "branches_in_county": 1,
+   "branches_total": 1,
+   "weight": 1.0,
+   "shares_total": 5993137.0,
+   "allocated": 5993137.0
+  },
+  {
+   "fips": "27137",
+   "cu": "61257",
+   "branches_in_county": 5,
+   "branches_total": 5,
+   "weight": 1.0,
+   "shares_total": 93809369.0,
+   "allocated": 93809369.0
+  },
+  {
+   "fips": "27137",
+   "cu": "62847",
+   "branches_in_county": 1,
+   "branches_total": 4,
+   "weight": 0.25,
+   "shares_total": 156865099.0,
+   "allocated": 39216274.75
+  },
+  {
+   "fips": "27137",
+   "cu": "63398",
+   "branches_in_county": 2,
+   "branches_total": 2,
+   "weight": 1.0,
+   "shares_total": 65604096.0,
+   "allocated": 65604096.0
+  },
+  {
+   "fips": "27137",
+   "cu": "63965",
+   "branches_in_county": 1,
+   "branches_total": 1,
+   "weight": 1.0,
+   "shares_total": 39957383.0,
+   "allocated": 39957383.0
+  },
+  {
+   "fips": "27137",
+   "cu": "64359",
+   "branches_in_county": 1,
+   "branches_total": 1,
+   "weight": 1.0,
+   "shares_total": 5994876.0,
+   "allocated": 5994876.0
+  },
+  {
+   "fips": "27137",
+   "cu": "64655",
+   "branches_in_county": 2,
+   "branches_total": 2,
+   "weight": 1.0,
+   "shares_total": 107457705.0,
+   "allocated": 107457705.0
+  },
+  {
+   "fips": "27137",
+   "cu": "67173",
+   "branches_in_county": 1,
+   "branches_total": 12,
+   "weight": 0.08333333333333333,
+   "shares_total": 629919937.0,
+   "allocated": 52493328.083333336
+  },
+  {
+   "fips": "27137",
+   "cu": "68671",
+   "branches_in_county": 1,
+   "branches_total": 91,
+   "weight": 0.01098901098901099,
+   "shares_total": 16680233985.0,
+   "allocated": 183299274.56043956
+  },
+  {
+   "fips": "27137",
+   "cu": "68685",
+   "branches_in_county": 4,
+   "branches_total": 5,
+   "weight": 0.8,
+   "shares_total": 280369388.0,
+   "allocated": 224295510.4
+  }
+ ],
+ "proximity": {
+  "method": "branches in the same ZIP code",
+  "pairs": []
+ },
+ "method": {
+  "cu_allocation": "Credit unions don\u2019t report deposits by branch, so each one\u2019s total (Sept. 30, 2026) is split across counties by its number of branches in each. Census population figures, the usual weights, weren\u2019t reachable for this draft.",
+  "bank_deposits": "Bank deposits by county come from the FDIC branch survey of June 30, 2026, for every bank in each county.",
+  "vintage": "County deposits are June 30, 2026 (bank branches) and Sept. 30, 2026 (credit unions); balance-sheet figures are Sept. 30, 2026."
+ }
+}

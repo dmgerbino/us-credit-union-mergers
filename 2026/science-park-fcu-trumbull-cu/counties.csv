@@ -1,0 +1,3 @@
+fips,county,state,market_deposits,buyer_deposits,target_deposits,buyer_share,target_share,combined_share,combined_rank,hhi_before,hhi_after,hhi_change,competitors,credit_union_share,credit_union_figures_allocated
+9170,South Central Connecticut,CT,23309456725,2852647,0,0.012,0.0,0.012,42,866,866,0,42,12.425,yes
+9120,Greater Bridgeport,CT,14028477806,0,2264073,0.0,0.016,0.016,28,2531,2531,0,29,7.517,yes
